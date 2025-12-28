@@ -1,0 +1,14 @@
+.idea
+venv
+.venv
+
+frames
+results/
+__pycache__
+
+
+logs/
+*.log
+
+cache/
+debug_masks/

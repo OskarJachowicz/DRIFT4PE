@@ -1,0 +1,8 @@
+{
+  "player_name": "Player",
+  "server_address": "localhost",
+  "server_port": 8888,
+  "sound_enabled": true,
+  "fullscreen": false,
+  "auto_discovery": true
+}
