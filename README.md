@@ -1,5 +1,5 @@
 # Drift4pe
-Projekt na przedmiot Komunikacja Człowiek-Komputer
+Wyścigowa gra multiplayer oparta o architekturę klient-serwer. 
 
 ## Wymagania
 - Python 3.8 lub nowszy
